@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Grupo</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f4f4f4;
+  color:#333;
+}
+
+header{
+  background:#0077cc;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 10px;
+  font-weight:bold;
+}
+
+.hero{
+  background:linear-gradient(to right,#0077cc,#00aaff);
+  text-align:center;
+  color:white;
+  padding:60px 20px;
+}
+
+.hero img{
+  width:90%;
+  max-width:900px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:#0077cc;
+}
+
+.equipe{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  text-align:center;
+  cursor:pointer;
+  transition:0.3s;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  background:#eef7ff;
+}
+
+/* PÁGINAS */
+.pagina{
+  display:none;
+  max-width:700px;
+  margin:50px auto;
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* BOTÃO */
+button{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  background:#0077cc;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Nosso Grupo</h1>
+
+  <!-- MENU CORRIGIDO -->
+  <nav>
+    <a href="#" onclick="mostrarHome()">Início</a>
+    <a href="#" onclick="abrir('integrantes')">Integrantes</a>
+    <a href="#" onclick="abrir('playlist')">Playlist</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div id="home">
+
+<section class="hero">
+  <h2>Bem-vindo ao Nosso Site</h2>
+  <p>Clique em um integrante</p>
+  <img src="imagem1.png" alt="Foto do grupo">
+</section>
+
+<section class="container">
+  <h2>Integrantes</h2>
+
+  <div class="equipe">
+    <div class="card" onclick="abrir('nathan')"><h3>Nathan</h3></div>
+    <div class="card" onclick="abrir('lucas')"><h3>Lucas</h3></div>
+    <div class="card" onclick="abrir('camila')"><h3>Camila</h3></div>
+    <div class="card" onclick="abrir('laiany')"><h3>Laiany</h3></div>
+  </div>
+</section>
+
+</div>
+
+<!-- ⭐ NOVA ABA: INTEGRANTES (TODOS OS PERFIS) -->
+<div id="integrantes" class="pagina">
+  <h1>Integrantes do Grupo</h1>
+
+  <p><b>Nathan:</b> Me chamo Nathan, tenho 15 anos e gosto muito de jogos e de futebol, torço para o Cruzeiro.</p>
+  <p><b>Lucas:</b> Me chamo Lucas tenho 16 anos. Gosto de jogos e de futebol e também torço para o Cruzeiro.</p>
+  <p><b>Camila:</b> Me chamo Camila tenho 16 anos. Gosto de atividades do ramo rural e torço para o Atlético.</p>
+  <p><b>Laiany:</b> Me chamo Laiany tenho 16 anos. Gosto de assistir filmes e séries, sou leitora e torço para o Cruzeiro.</p>
+
+  <button onclick="mostrarHome()">Voltar</button>
+</div>
+
+<!-- PÁGINAS INDIVIDUAIS -->
+<div id="nathan" class="pagina">
+  <h1>Nathan</h1>
+ <h2> <p>Me chamo Nathan, tenho 15 anos e gosto muito de jogos e de futebol, torço para o Cruzeiro.</p></h2>
+  <p>Nesse ano, irei participar de um intercâmbio para a Itália, onde fui finalista do projeto Passaporte Mineiro do Conhecimento. Para mim, essa é uma oportunidade única, em que nunca pensei que seria possível cursar o Ensino Médio no exterior, sem dúvidas, vou aproveitar bastante. Sempre me dediquei muito nos estudos, e é muito gratificante ver que isso está mudando meu futuro e minha vida.</p>
+    <button onclick="mostrarHome()">Voltar</button>
+</div>
+
+<div id="lucas" class="pagina">
+  <h1>Lucas</h1>
+ <h2> <p>Me chamo Lucas tenho 16 anos. Gosto de jogos e de futebol e também torço para o Cruzeiro.</p></h2>
+ <p>Nesse ano letivo estou aprendendo muitas coisas sobre informática por conta de um curso de informática que estou fazendo na escola, nesse ano pretendo fazer o ENEM. Nesse ano espero me divertir muito e estudar cada vez mais, explorar novos hobbies e conhecer novas pessoas.</p>
+  <button onclick="mostrarHome()">Voltar</button>
+</div>
+
+<div id="camila" class="pagina">
+  <h1>Camila</h1>
+  <h2><p>Me chamo Camila tenho 16 anos. Gosto de atividades do ramo rural e torço para o Atlético.</p></h2>
+  <p>Neste ano letivo, tenho achado muito legais as atividades que realizamos, principalmente porque o curso de informática tem me proporcionado várias oportunidades de aprender coisas novas e até criar novos hobbies. Mesmo sendo um ano um pouco conturbado na minha vida pessoal, estou muito feliz e cada vez mais grata por tudo que tenho vivido.
+Ainda este ano, pretendo fazer o ENEM e mais uma etapa do vestibular da UFMG. Um dos momentos que mais me marcou com a turma foi quando eles foram me visitar e me acolheram de uma forma muito carinhosa em um momento difícil.</p>
+  <button onclick="mostrarHome()">Voltar</button>
+</div>
+
+<div id="laiany" class="pagina">
+  <h1>Laiany</h1>
+  <h2><p>Me chamo Laiany tenho 16 anos. Gosto de assistir filmes e séries, sou leitora e torço para o Cruzeiro.</p></h2>
+  <p>Sou uma pessoa dedicada, responsável e comprometida com meus objetivos. Procuro sempre aprender coisas novas e melhorar minhas habilidades, tanto nos estudos quanto na vida pessoal. Tenho facilidade para trabalhar em equipe, respeito as pessoas ao meu redor e busco agir com educação e honestidade. Também gosto de aproveitar meu tempo livre com atividades que me ajudam a relaxar e desenvolver novos interesses. Acredito que a educação e o esforço são fundamentais para construir um bom futuro e alcançar meus sonhos.</p>
+  <button onclick="mostrarHome()">Voltar</button>
+</div>
+
+<!-- PLAYLIST -->
+<div id="playlist" class="pagina">
+  <h1>Playlist</h1>
+  <h2>Um pouquinho dos nossos gostos musicais</h2>
+  <p>Tempo Perdido — Legião Urbana</P>
+<p>1965 (Duas Tribos) — Legião Urbana</p>
+<p>Pais e Filhos — Legião Urbana</p>
+<p>Por Enquanto — Cássia Eller</p>
+<p>3x4 — Engenheiros do Hawaii</p>
+<p>Infinita Highway — Engenheiros do Hawaii</p>
+<p>Dias de Luta, Dias de Glória — Charlie Brown Jr.</p>
+<p>Só os Loucos Sabem — Charlie Brown Jr.</p>
+<p>Primeiros Erros — Capital Inicial</p>
+<p>À Sua Maneira — Capital Inicial</p>
+<p>Anna Júlia — Los Hermanos</p>
+<p>O Vento — Los Hermanos</p>
+<p>Lanterna dos Afogados — Os Paralamas do Sucesso</p>
+<p>Meu Erro — Os Paralamas do Sucesso</p>
+<p>Exagerado — Cazuza</p>
+<p>Pro Dia Nascer Feliz — Barão Vermelho</p>
+<p>Pra Você Guardei o Amor — Nando Reis</p>
+<p>Relicário — Nando Reis</p>
+<p>Aonde Quer Que Eu Vá — Os Paralamas do Sucesso</p>
+<p>Na sua estante -- Pitty</p>
+<p>Te levo comigo --- Restart</p>
+<p>Malandragem -- Cássia Eller</p>
+<p>Evidências — Chitãozinho & Xororó</p>
+<p>Telefone Mudo — Trio Parada Dura</p>
+<p>Fio de Cabelo — Chitãozinho & Xororó</p>
+<p>Boate Azul — Bruno & Marrone</p>
+<p>Dormi na Praça — Bruno & Marrone</p>
+<p>Página de Amigos — Chitãozinho & Xororó</p>
+<p>Tocando em Frente — Almir Sater</p>
+<p>Choram as Rosas — Bruno & Marrone</p>
+<p>Como Faz Com Ele — Marília Mendonça</p>
+<p>Infiel — Marília Mendonça</p>
+<p>Cuida Bem Dela — Henrique & Juliano</p>
+<p>Vidinha de Balada — Henrique & Juliano</p>
+<p>Romântico Anônimo — Marcos & Belutti</p>
+<p>Domingo de Manhã — Marcos & Belutti</p>
+<p>Pra Ser Feliz — Daniel</p>
+<p>10% — Maiara & Maraisa</p>
+<p>Medo Bobo — Maiara & Maraisa</p>
+<p>Escreve Aí — Luan Santana</p>
+<p>Meteoro — Luan Santana</p>
+<p>Cê Topa — Luan Santana</p>
+<p>Ilhabela -- MC Magal</p>
+<p>Um pedido -- Hungria</p>
+<p>Lembranças -- Hungria</p>
+<p>Capítulo 4, versículo 3 -- Racionais mc's</p>
+  <button onclick="mostrarHome()">Voltar</button>
+</div>
+
+<footer>
+  <p>© 2026 Nosso Grupo</p>
+</footer>
+
+<script>
+
+function abrir(id){
+  document.getElementById("home").style.display = "none";
+
+  document.querySelectorAll(".pagina").forEach(p => {
+    p.style.display = "none";
+  });
+
+  document.getElementById(id).style.display = "block";
+}
+
+function mostrarHome(){
+  document.querySelectorAll(".pagina").forEach(p => {
+    p.style.display = "none";
+  });
+
+  document.getElementById("home").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
